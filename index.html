@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>SMS</h2>
+        <p>Student Management</p>
+
+        <nav>
+            <a href="#">Dashboard</a>
+            <a href="#studentForm">Add Student</a>
+            <a href="#studentList">Student List</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h1>Dashboard</h1>
+            <p>Welcome to Student Management System</p>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Marks</h3>
+                <p id="averageMarks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Highest Marks</h3>
+                <p id="highestMarks">0</p>
+            </div>
+        </section>
+
+        <section class="form-section" id="studentForm">
+            <h2 id="formTitle">Add New Student</h2>
+
+            <div class="form-grid">
+                <input type="number" id="roll" placeholder="Enter Roll Number">
+                <input type="text" id="name" placeholder="Enter Student Name">
+                <input type="number" id="marks" placeholder="Enter Marks">
+            </div>
+
+            <div class="form-buttons">
+                <button type="button" id="addButton">Add Student</button>
+
+                <button type="button" id="cancelButton" style="display: none;">
+                    Cancel Edit
+                </button>
+            </div>
+        </section>
+
+        <section class="table-section" id="studentList">
+
+            <div class="table-header">
+                <h2>Student Records</h2>
+
+                <input type="text" id="searchInput"
+                    placeholder="Search by name or roll...">
+
+                <select id="sortSelect">
+                    <option value="default">Default Order</option>
+                    <option value="rollAsc">Roll Number: Low to High</option>
+                    <option value="rollDesc">Roll Number: High to Low</option>
+                    <option value="marksAsc">Marks: Low to High</option>
+                    <option value="marksDesc">Marks: High to Low</option>
+                </select>
+
+                <button type="button" id="exportButton">
+                    Export CSV
+                </button>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll Number</th>
+                            <th>Student Name</th>
+                            <th>Marks</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody></tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

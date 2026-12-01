@@ -1,0 +1,16 @@
+# Executable files
+*.exe
+
+# Temporary files
+*.tmp
+temp.txt
+students_backup.txt
+compile_error.txt
+
+# Database files
+*.db
+*.db-journal
+
+# Test files
+test.cpp
+test.exe
